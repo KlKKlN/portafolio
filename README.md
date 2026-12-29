@@ -2,6 +2,8 @@
 
 Soy estudiante de Contaduría Pública en la UCA, El Salvador. Uso inteligencia artificial para automatizar tareas repetitivas de mi día a día y de mi trabajo.
 
+**[Ver el portafolio en línea](https://klkkln.github.io/portafolio/)** · [Probar la app de finanzas](https://klkkln.github.io/portafolio/finanzas/) · [Probar la app de gimnasio](https://klkkln.github.io/portafolio/gimnasio/) · [Probar el lector de facturas](https://klkkln.github.io/portafolio/#facturas)
+
 ![App de finanzas](img/k_dashboard_d.webp)
 
 ## Proyectos
