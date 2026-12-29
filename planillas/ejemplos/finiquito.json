@@ -1,0 +1,15 @@
+{
+  "empresa": "EMPRESA DE EJEMPLO, S.A. DE C.V.",
+  "nombre": "Ana Ejemplo",
+  "dui": "00000000-0",
+  "tipo": "despido_injustificado",
+  "fecha_ingreso": "2026-02-02",
+  "fecha_salida": "2027-01-15",
+  "salario_mensual": 600,
+  "dias_pendientes": 15,
+  "lugar": "en el distrito de San Salvador",
+  "pie": [
+    "Calle Ejemplo #1, San Salvador",
+    "correo@ejemplo.com"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "identificacion": {
+    "tipoDte": "03",
+    "codigoGeneracion": "EJ-04-no-cuadra",
+    "fecEmi": "2027-01-15"
+  },
+  "emisor": {
+    "nombre": "Transporte Ejemplo"
+  },
+  "resumen": {
+    "totalGravada": 120,
+    "tributos": [
+      {
+        "codigo": "20",
+        "valor": 15.6
+      }
+    ],
+    "montoTotalOperacion": 153.6
+  }
+}

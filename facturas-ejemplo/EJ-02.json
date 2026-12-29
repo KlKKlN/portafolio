@@ -1,0 +1,28 @@
+{
+  "identificacion": {
+    "tipoDte": "03",
+    "codigoGeneracion": "EJ-02",
+    "fecEmi": "2027-01-08"
+  },
+  "emisor": {
+    "nombre": "Gasolinera Ejemplo"
+  },
+  "resumen": {
+    "totalGravada": 30.97,
+    "tributos": [
+      {
+        "codigo": "20",
+        "valor": 4.03
+      },
+      {
+        "codigo": "D1",
+        "valor": 1.8
+      },
+      {
+        "codigo": "C8",
+        "valor": 0.9
+      }
+    ],
+    "montoTotalOperacion": 37.7
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "identificacion": {
+    "tipoDte": "03",
+    "codigoGeneracion": "EJ-01",
+    "fecEmi": "2027-01-05"
+  },
+  "emisor": {
+    "nombre": "Papelería Ejemplo"
+  },
+  "resumen": {
+    "totalGravada": 84,
+    "tributos": [
+      {
+        "codigo": "20",
+        "valor": 10.92
+      }
+    ],
+    "montoTotalOperacion": 94.92
+  }
+}
